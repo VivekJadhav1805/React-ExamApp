@@ -1,0 +1,8 @@
+.control{
+  height: 40px;
+}
+
+input[type='button']{
+background-color: cornflowerblue;
+color: aliceblue;
+}
